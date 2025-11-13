@@ -1,0 +1,7 @@
+[0.006s] Invoking command in '/home/long/桌面/b/src/build/dynamic_removal': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/long/桌面/b/src/dynamic_removal -DCMAKE_INSTALL_PREFIX=/home/long/桌面/b/src/install/dynamic_removal
+[0.012s] [31mCMake Error at CMakeLists.txt:49 (endif):
+[0.012s]   Flow control statements are not properly nested.
+[0.012s] 
+[0.012s] [0m
+[0.012s] -- Configuring incomplete, errors occurred!
+[0.013s] Invoked command in '/home/long/桌面/b/src/build/dynamic_removal' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/long/桌面/b/src/dynamic_removal -DCMAKE_INSTALL_PREFIX=/home/long/桌面/b/src/install/dynamic_removal

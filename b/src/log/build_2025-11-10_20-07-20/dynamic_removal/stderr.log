@@ -1,0 +1,4 @@
+[31mCMake Error at CMakeLists.txt:49 (endif):
+  Flow control statements are not properly nested.
+
+[0m

@@ -1,0 +1,60 @@
+[0.006s] Invoking command in '/home/long/桌面/b/build/dynamic_removal': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/long/桌面/b/build/dynamic_removal -- -j24 -l24
+[0.026s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.087s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.102s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.103s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.104s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.108s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.122s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.139s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.140s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.184s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.203s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.222s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[0.241s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.254s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.403s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.406s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.485s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.489s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.493s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.561s] -- Found Qhull version 8.0.2
+[0.630s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.696s] [33mCMake Warning (dev) at CMakeLists.txt:16 (find_package):
+[0.696s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[0.696s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[0.696s]   command to set the policy and suppress this warning.
+[0.696s] 
+[0.696s]   CMake variable PCL_ROOT is set to:
+[0.696s] 
+[0.696s]     /usr
+[0.696s] 
+[0.696s]   For compatibility, CMake is ignoring the variable.
+[0.696s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.696s] [0m
+[0.746s] -- Configuring done
+[0.759s] -- Generating done
+[0.764s] -- Build files have been written to: /home/long/桌面/b/build/dynamic_removal
+[0.786s] [35m[1mConsolidate compiler generated dependencies of target dynamic_removal_node[0m
+[0.800s] [100%] Built target dynamic_removal_node
+[0.806s] Invoked command in '/home/long/桌面/b/build/dynamic_removal' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/long/桌面/b/build/dynamic_removal -- -j24 -l24
+[0.818s] Invoking command in '/home/long/桌面/b/build/dynamic_removal': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/long/桌面/b/build/dynamic_removal
+[0.820s] -- Install configuration: ""
+[0.820s] -- Up-to-date: /home/long/桌面/b/install/dynamic_removal/lib/dynamic_removal/dynamic_removal_node
+[0.820s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/ament_index/resource_index/package_run_dependencies/dynamic_removal
+[0.821s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/ament_index/resource_index/parent_prefix_path/dynamic_removal
+[0.821s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/environment/ament_prefix_path.sh
+[0.821s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/environment/ament_prefix_path.dsv
+[0.822s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/environment/path.sh
+[0.822s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/environment/path.dsv
+[0.822s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/local_setup.bash
+[0.822s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/local_setup.sh
+[0.822s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/local_setup.zsh
+[0.822s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/local_setup.dsv
+[0.823s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/package.dsv
+[0.823s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/ament_index/resource_index/packages/dynamic_removal
+[0.823s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.823s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/cmake/dynamic_removalConfig.cmake
+[0.823s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/cmake/dynamic_removalConfig-version.cmake
+[0.823s] -- Installing: /home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/package.xml
+[0.823s] Invoked command in '/home/long/桌面/b/build/dynamic_removal' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/long/桌面/b/build/dynamic_removal

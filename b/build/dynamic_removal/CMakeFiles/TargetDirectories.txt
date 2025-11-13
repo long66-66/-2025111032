@@ -1,0 +1,10 @@
+/home/long/桌面/b/build/dynamic_removal/CMakeFiles/uninstall.dir
+/home/long/桌面/b/build/dynamic_removal/CMakeFiles/dynamic_removal_uninstall.dir
+/home/long/桌面/b/build/dynamic_removal/CMakeFiles/dynamic_removal_node.dir
+/home/long/桌面/b/build/dynamic_removal/CMakeFiles/test.dir
+/home/long/桌面/b/build/dynamic_removal/CMakeFiles/edit_cache.dir
+/home/long/桌面/b/build/dynamic_removal/CMakeFiles/rebuild_cache.dir
+/home/long/桌面/b/build/dynamic_removal/CMakeFiles/list_install_components.dir
+/home/long/桌面/b/build/dynamic_removal/CMakeFiles/install.dir
+/home/long/桌面/b/build/dynamic_removal/CMakeFiles/install/local.dir
+/home/long/桌面/b/build/dynamic_removal/CMakeFiles/install/strip.dir

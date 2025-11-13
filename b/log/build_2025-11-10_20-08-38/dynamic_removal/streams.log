@@ -1,0 +1,7 @@
+[0.004s] Invoking command in '/home/long/桌面/b/build/dynamic_removal': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/long/桌面/b/src/dynamic_removal -DCMAKE_INSTALL_PREFIX=/home/long/桌面/b/install/dynamic_removal
+[0.009s] [31mCMake Error at CMakeLists.txt:49:
+[0.009s]   Parse error.  Expected a command name, got unquoted argument with text ":".
+[0.009s] 
+[0.009s] [0m
+[0.009s] -- Configuring incomplete, errors occurred!
+[0.011s] Invoked command in '/home/long/桌面/b/build/dynamic_removal' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/long/桌面/b/src/dynamic_removal -DCMAKE_INSTALL_PREFIX=/home/long/桌面/b/install/dynamic_removal

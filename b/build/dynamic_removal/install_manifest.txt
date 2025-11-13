@@ -1,0 +1,17 @@
+/home/long/桌面/b/install/dynamic_removal/lib/dynamic_removal/dynamic_removal_node
+/home/long/桌面/b/install/dynamic_removal/share/ament_index/resource_index/package_run_dependencies/dynamic_removal
+/home/long/桌面/b/install/dynamic_removal/share/ament_index/resource_index/parent_prefix_path/dynamic_removal
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/environment/ament_prefix_path.sh
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/environment/ament_prefix_path.dsv
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/environment/path.sh
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/environment/path.dsv
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/local_setup.bash
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/local_setup.sh
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/local_setup.zsh
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/local_setup.dsv
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/package.dsv
+/home/long/桌面/b/install/dynamic_removal/share/ament_index/resource_index/packages/dynamic_removal
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/cmake/ament_cmake_export_dependencies-extras.cmake
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/cmake/dynamic_removalConfig.cmake
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/cmake/dynamic_removalConfig-version.cmake
+/home/long/桌面/b/install/dynamic_removal/share/dynamic_removal/package.xml

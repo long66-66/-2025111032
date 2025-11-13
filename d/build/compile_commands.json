@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/home/long/c++/d/build",
+  "command": "/usr/bin/g++  -isystem /usr/include/opencv4 -g -o CMakeFiles/d.dir/src/main.cpp.o -c /home/long/c++/d/src/main.cpp",
+  "file": "/home/long/c++/d/src/main.cpp"
+}
+]

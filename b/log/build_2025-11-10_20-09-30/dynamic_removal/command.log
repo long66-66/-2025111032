@@ -1,0 +1,6 @@
+Invoking command in '/home/long/桌面/b/build/dynamic_removal': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/long/桌面/b/src/dynamic_removal -DCMAKE_INSTALL_PREFIX=/home/long/桌面/b/install/dynamic_removal
+Invoked command in '/home/long/桌面/b/build/dynamic_removal' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/long/桌面/b/src/dynamic_removal -DCMAKE_INSTALL_PREFIX=/home/long/桌面/b/install/dynamic_removal
+Invoking command in '/home/long/桌面/b/build/dynamic_removal': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/long/桌面/b/build/dynamic_removal -- -j24 -l24
+Invoked command in '/home/long/桌面/b/build/dynamic_removal' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/long/桌面/b/build/dynamic_removal -- -j24 -l24
+Invoking command in '/home/long/桌面/b/build/dynamic_removal': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/long/桌面/b/build/dynamic_removal
+Invoked command in '/home/long/桌面/b/build/dynamic_removal' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/long/桌面/b/build/dynamic_removal
